@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niente da vedere</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#FBF6EE; --green:#1F4A35; --red:#A8233A; --ink:#2A2522; --muted:#6A5F57; --gold:#B08433; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', system-ui, sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+  main {
+    max-width: 520px; width: 100%;
+    text-align: center;
+    border: 1.5px solid var(--green);
+    box-shadow: inset 0 0 0 4px var(--cream), inset 0 0 0 5px var(--green);
+    padding: 56px 32px 40px;
+  }
+  .kicker { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: var(--green); }
+  h1 { margin: 14px 0 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(32px, 7vw, 44px); line-height: 1.1; color: var(--red); }
+  .divider { display: flex; align-items: center; gap: 10px; width: 56%; margin: 18px auto; }
+  .divider span { flex: 1; height: 1px; background: var(--gold); }
+  p { margin: 0; font-size: 17px; line-height: 1.55; }
+  .hint { margin-top: 10px; color: var(--muted); font-size: 15px; }
+  kbd { font-family: ui-monospace, Menlo, monospace; font-size: 14px; padding: 2px 7px; border: 1.5px solid var(--ink); border-radius: 5px; background: #fff; }
+  .sign { margin-top: 32px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 26px; color: var(--red); }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Giorno 15 · Easter egg</p>
+  <h1>Qui non c'è niente da vedere.</h1>
+  <div class="divider" aria-hidden="true">
+    <span></span>
+    <svg width="14" height="13" viewBox="0 0 24 22"><path d="M12 21s-9-5.6-9-12A5 5 0 0 1 12 6a5 5 0 0 1 9 3c0 6.4-9 12-9 12z" fill="#A8233A"/></svg>
+    <span></span>
+  </div>
+  <p>…oppure sì. Le cose importanti, tra developer, si dicono altrove.</p>
+  <p class="hint">Premi <kbd>F12</kbd> e apri la <strong>Console</strong>.</p>
+  <p class="sign">con amore, Zezza</p>
+</main>
+
+<script>
+  const heart = [
+    '   ♥♥♥♥     ♥♥♥♥   ',
+    ' ♥♥♥♥♥♥♥ ♥♥♥♥♥♥♥ ',
+    '♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥',
+    '♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥',
+    ' ♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥ ',
+    '   ♥♥♥♥♥♥♥♥♥♥♥   ',
+    '     ♥♥♥♥♥♥♥     ',
+    '       ♥♥♥       ',
+    '        ♥        '
+  ].join('\n');
+
+  console.log('%c' + heart, 'color:#A8233A; font-size:16px; line-height:1.15; font-family:monospace;');
+  console.log('%cLoli, ti amo.', 'color:#A8233A; font-size:28px; font-weight:bold; font-family:Georgia, serif;');
+  console.log('%cQuesto messaggio è stato deployato solo per te.', 'color:#2A2522; font-size:15px;');
+  console.warn('Rilevata dipendenza critica: Zezza. Non rimuovere.');
+  console.info('Hai trovato l\'easter egg. Premio: un bacio, da riscattare a vista.');
+  console.log('%c— Zezza, apprendista developer', 'color:#1F4A35; font-size:13px; font-style:italic;');
+</script>
+</body>
+</html>
